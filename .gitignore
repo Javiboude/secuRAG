@@ -11,3 +11,4 @@ wheels/
 
 # Claves y configuración local
 .env
+.DS_Store
