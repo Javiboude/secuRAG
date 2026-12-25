@@ -1,7 +1,7 @@
 [project]
 name = "securag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Asistente que responde preguntas de seguridad web con documentación de OWASP y cita sus fuentes."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
