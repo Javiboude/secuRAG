@@ -1,10 +1,13 @@
 [project]
 name = "securag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Asistente que responde preguntas de seguridad web con documentación de OWASP y cita sus fuentes."
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "psycopg[binary]>=3.3.11",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 securag = "securag:main"
