@@ -5,6 +5,7 @@ description = "Asistente que responde preguntas de seguridad web con documentaci
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "httpx>=0.29.0",
     "psycopg[binary]>=3.3.11",
     "python-dotenv>=1.2.4",
 ]
